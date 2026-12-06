@@ -268,3 +268,7 @@ Bu repo yaşayan bir düşünce ve analiz arşividir. Yeni vaka analizleri, kura
 > *"Kendi kavramlarıyla düşünemeyenler, başkalarının zihin hapishanesinde mahkûm olmaya mecburdur."*
 
 > *"Yalnızca karanlığa sövmek yerine, hakikatin kandilini yakmakla mükellefiz."*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
